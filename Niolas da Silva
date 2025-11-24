@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minhas Memórias do 2º Ano - Programação</title>
+    <!-- Carrega o Tailwind CSS para estilização moderna e responsiva -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Estilização básica e customização do Tailwind */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6; /* Fundo cinza claro */
+        }
+        .container-section {
+            max-width: 900px;
+            margin: 1.25rem auto; /* 20px */
+            padding: 1.5rem; /* 24px */
+            background: #ffffff;
+            border-radius: 1rem; /* 16px */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        .timeline-item {
+            position: relative;
+            padding: 1rem 0 1rem 2rem;
+            border-left: 2px solid #3b82f6; /* Cor primária azul */
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -8px;
+            top: 1.5rem;
+            width: 14px;
+            height: 14px;
+            background-color: #3b82f6;
+            border-radius: 50%;
+            border: 2px solid #ffffff;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Cabeçalho (Header) -->
+    <header class="bg-blue-600 text-white text-center py-12 px-6 shadow-lg">
+        <h1 class="text-4xl sm:text-5xl font-extrabold mb-2">
+            Minhas Memórias do 2º Ano
+        </h1>
+        <p class="text-xl sm:text-2xl font-light">
+            Disciplina de Programação
+        </p>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="p-4 sm:p-6">
+
+        <!-- Seção: O que aprendi -->
+        <section class="container-section">
+            <h2 class="text-3xl font-bold text-blue-600 mb-6 border-b-2 border-blue-200 pb-2">
+                🚀 O Que Eu Aprendi
+            </h2>
+            <p class="text-lg mb-4 text-gray-600 italic">
+                O 2º ano foi a fundação. Aqui estão os conhecimentos que mais me marcaram:
+            </p>
+            <ul class="space-y-3 list-none p-0">
+                <!-- Ícone representativo para cada aprendizado (usando emojis para simplicidade) -->
+                <li class="flex items-center text-lg bg-gray-50 p-3 rounded-lg shadow-sm">
+                    <span class="text-2xl mr-3">🧠</span>
+                    **Lógica de Programação Avançada:** Domínio de estruturas de controle complexas e a arte de resolver problemas.
+                </li>
+                <li class="flex items-center text-lg bg-gray-50 p-3 rounded-lg shadow-sm">
+                    <span class="text-2xl mr-3">💻</span>
+                    **Desenvolvimento Web Frontend:** Proficiência em HTML, CSS moderno (Flexbox/Grid) e JavaScript para interatividade.
+                </li>
+                <li class="flex items-center text-lg bg-gray-50 p-3 rounded-lg shadow-sm">
+                    <span class="text-2xl mr-3">💾</span>
+                    **Introdução a Bancos de Dados (SQL):** Aprender a modelar e gerenciar dados, fundamental para qualquer sistema.
+                </li>
+                <li class="flex items-center text-lg bg-gray-50 p-3 rounded-lg shadow-sm">
+                    <span class="text-2xl mr-3">✨</span>
+                    **Boas Práticas de Código:** Escrever código limpo, comentado e fácil de manter, pensando no futuro.
+                </li>
+            </ul>
+        </section>
+
+        <!-- Seção: O que mais gostei -->
+        <section class="container-section">
+            <h2 class="text-3xl font-bold text-blue-600 mb-6 border-b-2 border-blue-200 pb-2">
+                🌟 O Que Mais Gostei
+            </h2>
+            <p class="text-lg bg-yellow-50 p-4 rounded-lg border-l-4 border-yellow-500">
+                A parte mais divertida foi ver o código *ganhar vida*. Gosto do processo de planejar uma funcionalidade complexa no papel e depois transformá-la em algo que realmente funciona no navegador ou no console. A **satisfação de resolver um *bug*** que parecia impossível é a minha favorita! Além disso, a colaboração nos projetos em grupo fez com que as aulas fossem mais dinâmicas e eficazes.
+            </p>
+        </section>
+
+        <!-- Seção: Linha do Tempo e Memória Especial -->
+        <section class="container-section">
+            <h2 class="text-3xl font-bold text-blue-600 mb-6 border-b-2 border-blue-200 pb-2">
+                🗓️ Minha Linha do Tempo & Memória Especial
+            </h2>
+
+            <!-- Imagem/Ícone Representativo para a Turma -->
+            <div class="flex justify-center mb-6">
+                <!-- Placeholder de Imagem para autorização, use uma foto real da turma se tiver permissão -->
+                <div class="bg-gray-200 p-6 rounded-full w-32 h-32 flex items-center justify-center text-4xl text-gray-500 shadow-inner">
+                    🧑‍💻
+                </div>
+            </div>
+
+            <div class="space-y-8">
+                <!-- Item 1 da Linha do Tempo: Início -->
+                <div class="timeline-item bg-blue-50 hover:bg-blue-100 transition duration-300 rounded-lg shadow-md">
+                    <p class="font-semibold text-blue-700">Primeiro Trimestre: A Base</p>
+                    <p>Iniciamos aprofundando a estrutura lógica. Lembro-me do desafio inicial de transicionar do pseudocódigo para a sintaxe real. Foi o momento de "aprender a pensar como um computador".</p>
+                </div>
+
+                <!-- Item 2 da Linha do Tempo: Projeto Central -->
+                <div class="timeline-item bg-green-50 hover:bg-green-100 transition duration-300 rounded-lg shadow-md">
+                    <p class="font-semibold text-green-700">Segundo Trimestre: O Projeto Web</p>
+                    <p>O grande projeto de desenvolvimento web! Criar nossa primeira aplicação completa (Frontend + Banco de Dados) foi um divisor de águas. Foi onde a teoria virou prática de verdade.</p>
+                </div>
+
+                <!-- Item 3 da Linha do Tempo: Memória Especial (Exemplo) -->
+                <div class="timeline-item bg-red-50 hover:bg-red-100 transition duration-300 rounded-lg shadow-md">
+                    <p class="font-semibold text-red-700">Terceiro Trimestre: 🚨 Memória Especial</p>
+                    <p class="font-medium">O dia em que passamos a noite toda (virtualmente!) depurando o erro do servidor que impedia a gravação de dados. Quando finalmente encontramos o ponto e corrigimos, a explosão de alegria no chat foi inesquecível. Um verdadeiro teste de trabalho em equipe!</p>
+                    <!-- Você pode adicionar mais detalhes aqui, como: "A foto que tiramos no laboratório depois disso." -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção: Mensagem para os próximos alunos -->
+        <section class="container-section text-center bg-indigo-50 border-4 border-indigo-300 border-dashed">
+            <h2 class="text-3xl font-bold text-indigo-700 mb-4">
+                📣 Mensagem para os Próximos Alunos
+            </h2>
+            <p class="text-xl italic text-indigo-800">
+                "Não desista no primeiro erro! A programação é uma maratona, não uma corrida de 100 metros. Use o Google, confie no seu colega e, principalmente, **documente seu código**. Você vai agradecer a si mesmo por isso no futuro. Aproveite essa jornada incrível!"
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Rodapé (Footer) -->
+    <footer class="bg-blue-600 text-white text-center py-6 px-6">
+        <p class="text-sm">Projeto: Memórias do 2º Ano - Programação | Desenvolvido por [Seu Nome Aqui]</p>
+        <p class="text-xs mt-1">#Programação #Memórias #2Ano</p>
+    </footer>
+
+</body>
+</html>
